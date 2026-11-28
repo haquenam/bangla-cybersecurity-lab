@@ -17,3 +17,6 @@ See ARCHITECTURE.md, REQUIREMENTS.md, ROADMAP.md, DECISIONS.md, BACKLOG.md, TEST
 ## Licensing
 
 Source code is MIT licensed; preserve LICENSE and its copyright notice. Original educational content is intended for open reuse; CC BY 4.0 is proposed as a separate content licence pending explicit confirmation. Academy and Cyber Lab logos are reserved brand assets, not a licence to imply affiliation or endorsement. See BRAND_ASSETS.md. External books, articles, fonts and resources retain their respective licences. No real network scanning or shell execution is performed. Do not publish credentials or learner personal information.
+
+## v0.2.0 Lesson 21 development preview
+Five guided exercises, three challenges and free practice, private/special IPv4 classifier, CIDR details, simulated DHCP, service and packet path feedback, local progress, evidence export. Direct link `#network-workspace`. Other labs and Project Studio remain planned. No live network activity. Static implementation retained for the recording candidate; React/Vite migration deferred to avoid destabilising the approved interface. Public deployment and browser acceptance pending.
