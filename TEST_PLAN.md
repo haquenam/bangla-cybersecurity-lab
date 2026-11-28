@@ -8,3 +8,5 @@ Current result: 13 Node assertions passed, including valid local traffic, subnet
 V0.3.0: re-test beginner mode first. DHCP: choose exercise, click DHCP, see four assigned values, test communication, read result and learning summary. Other exercises: fail initial test, pick wrong answer and retry, correct answer and test; check next exercise and shared completion. Run node tests/guide.test.cjs alongside network.test.cjs. Browser acceptance pending.
 
 33 guided state machine assertions passed against committed network and guide source in the development runtime. This is not browser acceptance.
+
+V0.3.1: from lab card and workspace open manual, read all six sections, use contents anchors, return to lab list and direct workspace, verify guided mode default and manual print layout. Check both desktop and mobile. Manual is public learner material only. Browser acceptance pending.

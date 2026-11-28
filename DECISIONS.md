@@ -8,3 +8,5 @@
 Public repository boundary: application code, learner-facing materials and technical documentation only. Unpublished presenter manuscripts, recording plans and private course production materials must remain outside the repository.
 
 UX001: teach first, then practise. Beginner mode is default; independent configuration, challenges, traces and export remain available separately. Unpublished presenter materials stay private.
+
+Every lab should have a learner-facing usage manual, separate from private presenter scripts. Link beneath lab exercise entry and inside workspace; navigation explicitly identifies the lab list. Network Lab manual establishes this pattern.
