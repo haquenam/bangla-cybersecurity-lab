@@ -6,3 +6,5 @@
 28 November: Owner requests first video recording once Network Lab is ready. Prior all-four-labs launch gate remains the full Module 6 release goal, but a Lesson 21 preview may be reviewed and recorded first, with other labs explicitly marked in development. Do not imply that unbuilt modules are available. Static implementation retained for first lesson candidate; production framework review later. No invented video or GitBook deep link.
 
 Public repository boundary: application code, learner-facing materials and technical documentation only. Unpublished presenter manuscripts, recording plans and private course production materials must remain outside the repository.
+
+UX001: teach first, then practise. Beginner mode is default; independent configuration, challenges, traces and export remain available separately. Unpublished presenter materials stay private.

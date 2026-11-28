@@ -5,3 +5,6 @@ Foundation import: embedded preview assets extracted into separate PNG files, or
 
 ## 0.2.0 | Lesson 21 recording candidate | 28 November 2026
 Expanded Network Lab to five guided exercises, three challenges, independent practice, CIDR calculation, address type identification, simulated DHCP, DNS and gateway routing, TCP/UDP ports and ICMP, step trace, local progress and text evidence export. Model regression checks: 61 passed against the authored model. Browser acceptance and resource validation pending. Other lab cards remain labelled in development. No merge, live deployment or DNS change.
+
+## 0.3.0 | Guided learning UX
+User acceptance identified unclear first actions. Beginner mode now defaults to five small guided tasks, one instruction/action at a time; existing full simulator remains independent practice. Both share progress. Browser re-test pending.

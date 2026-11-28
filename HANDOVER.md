@@ -8,3 +8,5 @@ Next activity: review draft foundation and shared Network Lab workspace, validat
 
 ## Checkpoint: Lesson 21 recording candidate
 v0.2.0 is on feature/foundation in draft PR #1. Five guided exercises, three challenges and free practice; 61 model checks passed. Review browser demo first. Lesson 21 can be recorded separately once validated; other simulators stay labelled in development. Original plan to test four labs before full Module 6 launch remains. Course production and unpublished presenter manuscripts are managed privately outside this repository. Only add published lesson resource links when available. GitHub Pages publication still pending; do not promise a working public link until deployed and verified. Next: user visual/functional browser review, then release decision and subsequent lab development.
+
+V0.3.0 checkpoint: beginner guided mode added after UX001. Full simulator retained as independent practice. Next step is browser acceptance of simple guided flow, starting with DHCP. No publication or merge yet.

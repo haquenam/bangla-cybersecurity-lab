@@ -4,3 +4,5 @@ Current result: 13 Node assertions passed, including valid local traffic, subnet
 
 ## Lesson 21 v0.2.0
 61 deterministic model assertions passed in development tool using the same function definitions committed in src/network.js and tests/network.test.cjs. Run `node tests/network.test.cjs` on the checkout. Manual browser acceptance: open homepage, deep link #network-workspace, select each of eight scenarios, reset, incorrect then correct settings, DHCP button, inspect service mismatch and trace, verify progress persists, export text, keyboard and phone reflow, other labs disabled, verify all external resource URLs. No production release until appropriate acceptance.
+
+V0.3.0: re-test beginner mode first. DHCP: choose exercise, click DHCP, see four assigned values, test communication, read result and learning summary. Other exercises: fail initial test, pick wrong answer and retry, correct answer and test; check next exercise and shared completion. Run node tests/guide.test.cjs alongside network.test.cjs. Browser acceptance pending.
