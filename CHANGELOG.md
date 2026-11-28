@@ -8,3 +8,5 @@ Expanded Network Lab to five guided exercises, three challenges, independent pra
 
 ## 0.3.0 | Guided learning UX
 User acceptance identified unclear first actions. Beginner mode now defaults to five small guided tasks, one instruction/action at a time; existing full simulator remains independent practice. Both share progress. Browser re-test pending.
+
+Guided flow: 33 state assertions passed. Diagram distinguishes DHCP address assignment and DNS lookup from subsequent server communication.
