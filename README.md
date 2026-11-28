@@ -20,3 +20,6 @@ Source code is MIT licensed; preserve LICENSE and its copyright notice. Original
 
 ## v0.2.0 Lesson 21 development preview
 Five guided exercises, three challenges and free practice, private/special IPv4 classifier, CIDR details, simulated DHCP, service and packet path feedback, local progress, evidence export. Direct link `#network-workspace`. Other labs and Project Studio remain planned. No live network activity. Static implementation retained for the recording candidate; React/Vite migration deferred to avoid destabilising the approved interface. Public deployment and browser acceptance pending.
+
+## Early access release v0.3.1
+Owner authorised release of Lesson 21 Network Lab and learner manual. Guided and independent modes available; other labs and Project Studio are not yet operational. Public GitHub Pages activation and live smoke test still required. Source licence remains MIT; unpublished presenter materials remain outside the repository.

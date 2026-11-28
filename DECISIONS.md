@@ -10,3 +10,5 @@ Public repository boundary: application code, learner-facing materials and techn
 UX001: teach first, then practise. Beginner mode is default; independent configuration, challenges, traces and export remain available separately. Unpublished presenter materials stay private.
 
 Every lab should have a learner-facing usage manual, separate from private presenter scripts. Link beneath lab exercise entry and inside workspace; navigation explicitly identifies the lab list. Network Lab manual establishes this pattern.
+
+Owner authorised Lesson 21 early access on 28 November 2026. Publish the lab and learner manual first, with other labs and project workspace clearly unavailable. Full Module 6 remains incremental. Merge via squash to avoid bringing intermediate private-material commits onto main. Prior public commit history remains a separate cleanup matter.

@@ -12,3 +12,5 @@ v0.2.0 is on feature/foundation in draft PR #1. Five guided exercises, three cha
 V0.3.0 checkpoint: beginner guided mode added after UX001. Full simulator retained as independent practice. Next step is browser acceptance of simple guided flow, starting with DHCP. No publication or merge yet.
 
 V0.3.1: public learner manual and clear return navigation added. Next verify manual links and guided flow on browser. Presenter material remains private. No merge or deployment.
+
+Early access release authorised. Regression tests rerun; Pages activation and live browser smoke test pending. Academy course overview integration is separate from unpublished classroom content.

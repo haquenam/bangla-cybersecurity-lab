@@ -13,3 +13,5 @@ Guided flow: 33 state assertions passed. Diagram distinguishes DHCP address assi
 
 ## 0.3.1 | Learner manual and return navigation
 Added a public learner-facing Network Lab manual with both modes, five guided tasks, independent experiments, optional real-device practice and learning outcomes. Link on Network Lab card and within workspace. Clear return to lab list. Unpublished presenter content is excluded. Browser acceptance pending.
+
+Release preparation: early access wording, .nojekyll for static GitHub Pages, regression model and guided state tests rerun: 61 assertions passed; 33 guided learning assertions passed. Owner authorised first release; browser acceptance and Pages activation still pending.
