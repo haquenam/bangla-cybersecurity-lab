@@ -17,3 +17,5 @@ Early access release authorised. Regression tests rerun; Pages activation and li
 
 ## Lesson 22 release candidate | 14 December 2026
 Feature branch feature/router-lab-lesson22. Implemented router.html, router-manual.html, src/router.js, src/router-ui.js, src/router.css and tests/router.test.cjs; updated only catalogue links/status in index.html. 31 router model assertions, 61 network and 33 guide regression assertions plus 50 structural/mocked-DOM checks passed in JS runtime. Real browser acceptance blocked by unavailable container. Review desktop/mobile and live smoke before merging/publishing; no DNS or hosting change. Presenter script remains private. After acceptance, release Lesson 22 incrementally and update published lesson links only when available.
+
+Lesson 22 release authorised by owner on 14 December 2026. Added clearer per-tab learning guidance without changing the recording script's controls. Model regression and structural checks passed; verify GitHub Pages deployment and live desktop/mobile interaction separately. Proceed with Video 25 recording after live smoke test. Lessons 23 and 24 remain planned.
