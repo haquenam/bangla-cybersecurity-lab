@@ -1,0 +1,24 @@
+'use strict';
+const assert=require('node:assert/strict');
+const model=require('../src/router.js');
+let count=0;
+(function checks(m,assert){
+ let s=m.initial(); const a=(k,v)=>{s=m.transition(s,k,v);return m.derive(s)};
+ assert(m.derive(s).online);assert(!m.derive(s).goals.router);
+ a("dhcp",false);assert(a("join").phone===null);assert(!m.derive(s).goals.router);
+ a("dhcp",true);assert(a("join").phone==="192.168.10.20");assert(m.derive(s).goals.router);
+ a("dhcp",false);assert(s.phone==="192.168.10.20");
+ assert(a("nat",false).online===false);assert(a("vpn",true).tunnel===false);assert(a("browse").goals.vpn===false);
+ a("nat",true);assert(m.derive(s).tunnel);assert(m.derive(s).publicIP==="198.51.100.25");
+ a("vpn",false);assert(a("browse").publicIP==="203.0.113.10");assert(!m.derive(s).goals.vpn);
+ a("vpn",true);assert(a("browse").goals.vpn);
+ a("security","wpa3");assert(!m.derive(s).goals.wifi);
+ a("security","wpa2");assert(!m.derive(s).goals.wifi);
+ assert(a("security","wpa3").goals.wifi);assert(!a("security","wep").goals.wifi);
+ let prev=s;a("security","invalid");assert(s===prev);
+ a("ssid"," <script> ");assert(s.ssid==="<script>");
+ a("ssid"," ");assert(s.ssid==="Demo Home");a("ssid","x".repeat(70));assert(s.ssid.length===32);
+ assert(a("guest",true).guestReach.includes("প্রবেশ বন্ধ"));assert(a("guest",false).guestReach.includes("নেটওয়ার্ক বন্ধ"));
+ assert(!m.derive(m.initial()).goals.vpn);assert(!m.derive(m.initial()).goals.wifi);
+})(model,x=>{assert.ok(x,'check '+(count+1));count++});
+console.log(count+' router model assertions passed');
