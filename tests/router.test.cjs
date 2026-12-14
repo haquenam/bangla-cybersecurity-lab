@@ -20,5 +20,7 @@ let count=0;
  a("ssid"," ");assert(s.ssid==="Demo Home");a("ssid","x".repeat(70));assert(s.ssid.length===32);
  assert(a("guest",true).guestReach.includes("প্রবেশ বন্ধ"));assert(a("guest",false).guestReach.includes("নেটওয়ার্ক বন্ধ"));
  assert(!m.derive(m.initial()).goals.vpn);assert(!m.derive(m.initial()).goals.wifi);
+ s=m.initial();a("join");a("dhcp",false);assert(!a("join").goals.router);a("dhcp",true);assert(a("join").goals.router);
+ s=m.initial();a("vpn",true);a("browse");a("vpn",false);assert(!a("browse").goals.vpn);a("vpn",true);assert(a("browse").goals.vpn);
 })(model,x=>{assert.ok(x,'check '+(count+1));count++});
 console.log(count+' router model assertions passed');
