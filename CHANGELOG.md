@@ -17,3 +17,6 @@ Added a public learner-facing Network Lab manual with both modes, five guided ta
 Release preparation: early access wording, .nojekyll for static GitHub Pages, regression model and guided state tests rerun: 61 assertions passed; 33 guided learning assertions passed. Owner authorised first release; browser acceptance and Pages activation still pending.
 
 Homepage wording alignment: protection and career pathway titles updated to match the owner-approved Academy course overview. No simulator changes.
+
+## 0.4.0 | Lesson 22 release candidate | 14 December 2026
+Added independent Router Lab page and three guided activities, free practice, local completion and Bengali learner manual. Added conceptual DHCP/NAT, SSID, WEP/WPA/WPA2/WPA3, guest isolation and full-tunnel VPN examples plus a Kali read-only command toolbox. Catalogue links enabled on the feature branch. No Network Lab source changes, no framework or hosting migration. 31 router, 61 existing network and 33 existing guide assertions passed in the development JS runtime against branch source; 50 structural and mocked-DOM interaction checks passed. Real browser acceptance outstanding; not deployed.
