@@ -23,3 +23,6 @@ Five guided exercises, three challenges and free practice, private/special IPv4 
 
 ## Early access release v0.3.1
 Owner authorised release of Lesson 21 Network Lab and learner manual. Guided and independent modes available; other labs and Project Studio are not yet operational. Public GitHub Pages activation and live smoke test still required. Source licence remains MIT; unpublished presenter materials remain outside the repository.
+
+## v0.4.0 Lesson 22 release candidate
+Router Lab adds three short guided activities (DHCP/NAT, WiFi security and VPN), independent practice, a Bengali learner manual and Kali command interpretation. Browser-only deterministic simulation, no real network I/O, no credentials, no new dependencies. Existing Network Lab retained. Router Lab is on a separate page using the existing Academy CSS; progress uses a separate browser-local key. Real browser acceptance and public release pending; lessons 23/24 and Project Studio remain unavailable.
