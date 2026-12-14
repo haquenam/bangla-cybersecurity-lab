@@ -31,3 +31,5 @@
 .r-tools h3{font-size:16px;color:var(--navy);margin:16px 0 4px;overflow-wrap:anywhere}
 .r-tools pre{background:var(--navy);color:white;padding:12px;border-radius:5px;font-size:13px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:650px){.r-nodes{grid-template-columns:repeat(2,minmax(0,1fr))}.r-card{padding:14px}.r-steps{gap:5px}.r-step{font-size:14px}.r-main h2{font-size:20px}}
+
+.r-mini{font-size:15px;color:var(--navy);margin:12px 0 2px}.r-start,.r-expect{color:var(--navy);font-size:15px}.r-purpose{border-top:1px solid var(--border);padding-top:12px;margin-top:12px;font-size:14px}.r-purpose summary{cursor:pointer;color:var(--ox);font-weight:600;padding:8px 0;min-height:44px}.r-purpose code{overflow-wrap:anywhere}.r-panel .r-task{margin-top:4px}
