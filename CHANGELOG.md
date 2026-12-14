@@ -20,3 +20,5 @@ Homepage wording alignment: protection and career pathway titles updated to matc
 
 ## 0.4.0 | Lesson 22 release candidate | 14 December 2026
 Added independent Router Lab page and three guided activities, free practice, local completion and Bengali learner manual. Added conceptual DHCP/NAT, SSID, WEP/WPA/WPA2/WPA3, guest isolation and full-tunnel VPN examples plus a Kali read-only command toolbox. Catalogue links enabled on the feature branch. No Network Lab source changes, no framework or hosting migration. 31 router, 61 existing network and 33 existing guide assertions passed in the development JS runtime against branch source; 50 structural and mocked-DOM interaction checks passed. Real browser acceptance outstanding; not deployed.
+
+Release approval, 14 December 2026: clarified learning objectives, next actions, expected results and specialist purpose in every Router Lab tab, without changing simulation controls. Repeated 31 router, 61 network and 33 guide model assertions and 43 structural checks successfully. Owner authorised early access; automated real browser and live Pages verification unavailable. Recording manuscripts remain private.
