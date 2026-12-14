@@ -14,3 +14,6 @@ V0.3.0 checkpoint: beginner guided mode added after UX001. Full simulator retain
 V0.3.1: public learner manual and clear return navigation added. Next verify manual links and guided flow on browser. Presenter material remains private. No merge or deployment.
 
 Early access release authorised. Regression tests rerun; Pages activation and live browser smoke test pending. Academy course overview integration is separate from unpublished classroom content.
+
+## Lesson 22 release candidate | 14 December 2026
+Feature branch feature/router-lab-lesson22. Implemented router.html, router-manual.html, src/router.js, src/router-ui.js, src/router.css and tests/router.test.cjs; updated only catalogue links/status in index.html. 31 router model assertions, 61 network and 33 guide regression assertions plus 50 structural/mocked-DOM checks passed in JS runtime. Real browser acceptance blocked by unavailable container. Review desktop/mobile and live smoke before merging/publishing; no DNS or hosting change. Presenter script remains private. After acceptance, release Lesson 22 incrementally and update published lesson links only when available.
