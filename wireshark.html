@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ওয়্যারশার্ক ল্যাব | Bangla Cyber Security Lab</title><link rel="stylesheet" href="src/styles.css"><link rel="icon" href="assets/tiger.png">
+<style>
+.lab26 h1{font-size:clamp(26px,4vw,36px);color:var(--navy);margin:8px 0 4px;line-height:1.45}.lab26 h2{color:var(--navy);font-size:22px;line-height:1.5;margin:0 0 12px}.lab26 .workcard{margin:20px 0}.lab26 p{margin:8px 0 14px}.lab26 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.lab26 .filters button{border:1px solid var(--border);border-radius:5px;background:var(--paper);color:var(--navy);padding:8px 14px;min-height:44px;font:600 14px var(--sans)}.lab26 .filters button[aria-pressed=true]{background:var(--navy);color:white;border-color:var(--navy)}.lab26 .packets{overflow-x:auto;border:1px solid var(--border);border-radius:7px}.lab26 table{width:100%;border-collapse:collapse;font:14px/1.6 var(--sans);min-width:570px;text-align:left}.lab26 th,.lab26 td{padding:10px 12px;border-bottom:1px solid var(--border);vertical-align:top}.lab26 th{background:var(--navy);color:white;white-space:nowrap}.lab26 tr:last-child td{border-bottom:none}.lab26 tbody tr:nth-child(even){background:var(--paper)}.lab26 .feedback{background:var(--soft);border-radius:6px;padding:11px 14px;min-height:60px;margin:14px 0}.lab26 .terminal{background:var(--navy);color:white;border-radius:7px;padding:14px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.8 monospace}.lab26 .terminal code{color:white;font:inherit}.lab26 .return{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.lab26 details{margin:14px 0}.lab26 .task{border-left:3px solid var(--green);padding:8px 12px;background:#f2f7f4}.lab26 ol{padding-inline-start:24px}.lab26 li{margin-bottom:8px}
+</style></head>
+<body><header class="top"><div class="wrap header"><div class="brand"><img class="tiger" src="assets/tiger.png" alt="Digital Bengal tiger"><div><div class="brandname" lang="en-GB">Bangla Cyber Security Lab</div><div class="brandbn">বাংলা সাইবার নিরাপত্তা ল্যাব</div></div></div><a href="https://enamulhaque.co.uk/academy/"><img class="academy" src="assets/academy.png" alt="Enamul Haque Academy"></a></div></header>
+<main class="wrap lab26"><a class="return" href="index.html#labs">← ল্যাবের তালিকায় ফিরে যান</a><p class="eyebrow" lang="en-GB">MODULE 6 · LESSON 23 · VIDEO 26</p><h1>ওয়্যারশার্ক দিয়ে নেটওয়ার্ক ট্রাফিক দেখা</h1><p>ইথিক্যাল হ্যাকিং শেখার শুরুতে বুঝতে হবে নেটওয়ার্কে কী ধরনের তথ্য চলাচল করে। এই ল্যাবে দুটি ছোট অনুশীলন করুন।</p>
+<section class="workcard" aria-labelledby="sample-title"><h2 id="sample-title">অনুশীলন ১: কোন প্যাকেটে কী আছে?</h2><p>নিচের তালিকাটি বাস্তব ট্রাফিক নয়, শেখার জন্য তৈরি একটি নমুনা। ফিল্টার বেছে নিয়ে HTTP, HTTPS, ICMP ও DNS আলাদা করে দেখুন।</p><div id="packet-filters" class="filters" role="group" aria-label="প্যাকেট ফিল্টার"><button type="button" data-filter="all" aria-pressed="true">সব প্যাকেট</button><button type="button" data-filter="http" aria-pressed="false">http</button><button type="button" data-filter="tls" aria-pressed="false">tls (HTTPS)</button><button type="button" data-filter="icmp" aria-pressed="false">icmp</button><button type="button" data-filter="dns" aria-pressed="false">dns</button></div>
+<noscript><p>ফিল্টার ব্যবহার করতে জাভাস্ক্রিপ্ট চালু করুন। সব নমুনা নিচে দেখা যাচ্ছে।</p></noscript>
+<div class="packets" tabindex="0" role="region" aria-label="নমুনা প্যাকেটের তালিকা"><table><thead><tr><th scope="col">No.</th><th scope="col">Source</th><th scope="col">Destination</th><th scope="col">Protocol</th><th scope="col">Info</th></tr></thead><tbody id="packet-rows">
+<tr data-protocol="dns"><td>1</td><td>192.0.2.10</td><td>192.0.2.53</td><td>DNS</td><td>Standard query A example.com</td></tr>
+<tr data-protocol="dns"><td>2</td><td>192.0.2.53</td><td>192.0.2.10</td><td>DNS</td><td>Response A 198.51.100.20</td></tr>
+<tr data-protocol="icmp"><td>3</td><td>192.0.2.10</td><td>198.51.100.20</td><td>ICMP</td><td>Echo request</td></tr>
+<tr data-protocol="icmp"><td>4</td><td>198.51.100.20</td><td>192.0.2.10</td><td>ICMP</td><td>Echo reply</td></tr>
+<tr data-protocol="http"><td>5</td><td>192.0.2.10</td><td>198.51.100.20</td><td>HTTP</td><td>HEAD / HTTP/1.1 (Host: example.com)</td></tr>
+<tr data-protocol="http"><td>6</td><td>198.51.100.20</td><td>192.0.2.10</td><td>HTTP</td><td>HTTP/1.1 200 OK</td></tr>
+<tr data-protocol="tls"><td>7</td><td>192.0.2.10</td><td>198.51.100.20</td><td>TLS</td><td>Client Hello</td></tr>
+<tr data-protocol="tls"><td>8</td><td>198.51.100.20</td><td>192.0.2.10</td><td>TLS</td><td>Encrypted Application Data</td></tr>
+</tbody></table></div>
+<div class="feedback" id="packet-feedback" role="status" aria-live="polite">৮টি নমুনা প্যাকেট। একটি ফিল্টার বেছে নিয়ে দেখুন কী পরিবর্তন হয়।</div>
+<p class="task">নিজেকে প্রশ্ন করুন। কোন ফিল্টারে ওয়েব অনুরোধের ঠিকানা ও পদ্ধতি সরাসরি পড়া যাচ্ছে? কোন ফিল্টারে ওয়েবের মূল তথ্য এনক্রিপ্ট করা আছে?</p><details><summary>উত্তর মিলিয়ে নিন</summary><p>http ফিল্টারে নমুনা HEAD অনুরোধ ও উত্তর পড়া যায়। tls ফিল্টারে HTTPS সংযোগের কিছু তথ্য দেখা যায়, কিন্তু এনক্রিপ্ট করা ওয়েবের মূল তথ্য সাধারণত পড়া যায় না। এই নমুনায় TLS প্যাকেটগুলো HTTPS সংযোগের অংশ।</p></details><p class="small">সব IP ঠিকানা নমুনার জন্য সংরক্ষিত। বাস্তব ক্যাপচারে TCP সহ আরও প্যাকেট থাকবে। TLS অন্য অ্যাপেও ব্যবহৃত হয়; HTTPS এর সব ধরন tls ফিল্টারে ধরা পড়ে না।</p></section>
+<section class="workcard" aria-labelledby="assignment-title"><h2 id="assignment-title">অনুশীলন ২: নিজের কালি লিনাক্সে ক্যাপচার করুন</h2><p>ভিডিও ২৬ দেখে ওয়্যারশার্ক প্রস্তুত করুন। এখানে শুধু নিজের তৈরি ট্রাফিক পরীক্ষা করবেন। অনুমতি ছাড়া অন্যের নেটওয়ার্ক বা ডিভাইসের ট্রাফিক ক্যাপচার করবেন না।</p>
+<ol><li>ওয়্যারশার্ক খুলুন। নিজের কালি লিনাক্সের সক্রিয় নেটওয়ার্ক ইন্টারফেস বেছে ক্যাপচার শুরু করুন। প্রয়োজন হলে এবং পাওয়া গেলে <code>any</code> ইন্টারফেস বেছে নিন।</li><li>টার্মিনালে নিচের চারটি কমান্ড একটি করে চালান। এগুলো সাধারণ ওয়েব অনুরোধ, সংযোগ পরীক্ষা ও DNS অনুসন্ধান করবে।</li></ol>
+<pre class="terminal"><code>curl -I --max-time 10 http://example.com/
+curl -I --http1.1 --max-time 10 https://example.com/
+ping -4 -c 2 example.com
+nslookup example.com</code></pre>
+<ol start="3"><li>ক্যাপচার বন্ধ করুন। ওয়্যারশার্কের Display Filter ঘরে একটি করে <code>http</code>, <code>tls</code>, <code>icmp</code> ও <code>dns</code> লিখে Enter চাপুন।</li><li>HTTP অনুরোধে কী পড়তে পারছেন এবং HTTPS এর এনক্রিপ্ট করা তথ্যের ক্ষেত্রে কী দেখছেন, তা তুলনা করুন। ICMP ও DNS এর প্যাকেটেও কী তথ্য পেলেন দেখুন।</li></ol>
+<p class="task">অ্যাসাইনমেন্ট: চারটি ফিল্টারের প্রতিটিতে কী দেখেছেন, এক বাক্যে লিখুন। HTTP ও HTTPS এর পার্থক্য নিজের ভাষায় ব্যাখ্যা করুন।</p><p class="small">কোনো ফিল্টারে প্যাকেট না পেলে সেটি অস্বাভাবিক নয়। ইন্টারফেস ভুল হতে পারে, HTTP বা ICMP বন্ধ থাকতে পারে, কিংবা DNS অন্যভাবে কাজ করতে পারে। প্রথম অনুশীলনের নমুনা দিয়ে ফলাফল মিলিয়ে নিন। কোনো পাসওয়ার্ড, ব্যক্তিগত তথ্য বা ক্যাপচার ফাইল অনলাইনে শেয়ার করবেন না।</p></section>
+<a class="btn alt" href="index.html#labs">ল্যাবে ফিরে যান</a></main><footer class="wrap foot">An Enamul Haque Academy Initiative · Early access</footer>
+<script>
+(function(){
+const filterButtons=Array.from(document.querySelectorAll('#packet-filters button'));
+const rows=Array.from(document.querySelectorAll('#packet-rows tr'));
+const feedback=document.getElementById('packet-feedback');
+const messages={all:'৮টি নমুনা প্যাকেট। একটি ফিল্টার বেছে নিয়ে দেখুন কী পরিবর্তন হয়।',http:'HTTP: অনুরোধের পদ্ধতি, Host ও উত্তর সরাসরি পড়া যাচ্ছে।',tls:'TLS: সংযোগের কিছু তথ্য আছে, কিন্তু এনক্রিপ্ট করা ওয়েবের মূল তথ্য পড়া যাচ্ছে না।',icmp:'ICMP: Echo request ও Echo reply দিয়ে যোগাযোগের ফল বোঝা যাচ্ছে।',dns:'DNS: কোন নামের IP খোঁজা হয়েছে ও কী উত্তর এসেছে তা দেখা যাচ্ছে।'};
+function selectFilter(filter){
+rows.forEach(row=>{row.hidden=filter!=='all'&&row.dataset.protocol!==filter;});
+filterButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter===filter)));
+feedback.textContent=messages[filter];
+}
+filterButtons.forEach(button=>button.addEventListener('click',()=>selectFilter(button.dataset.filter)));
+})();
+</script></body></html>
